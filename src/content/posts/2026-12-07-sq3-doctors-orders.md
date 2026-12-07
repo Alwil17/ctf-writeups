@@ -1,10 +1,10 @@
 ---
 title: "SQ3: Doctor's Orders — forum OSINT to a DICOM/Orthanc Lua RCE and a tar-wildcard root"
 date: 2026-12-07 20:00:00 +0000
-categories: ["TryHackMe", "Boot2Root"]
+categories: ["Advent of Cyber 2026", "Boot2Root"]
 tags: [boot2root, osint, password-cracking, dicom, orthanc, lua, command-injection, tar-wildcard, privesc, linux]
 lang: en
-ctf: "TryHackMe — SideQuest"
+ctf: "TryHackMe — Advent of Cyber 2026"
 category_label: "Boot2Root"
 difficulty: medium
 flag_format: "THM{...}"
