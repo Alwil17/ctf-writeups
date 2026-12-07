@@ -4,7 +4,7 @@ date: 2026-12-03 20:00:00 +0000
 categories: ["Advent of Cyber 2026", "Boot2Root"]
 tags: [boot2root, web, flask, command-injection, client-side, hmac, linux, privesc, thm]
 lang: en
-ctf: "Advent of Cyber 2026"
+ctf: "TryHackMe — Advent of Cyber 2026"
 category_label: "Boot2Root"
 difficulty: easy
 points: 60
